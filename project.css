@@ -1,0 +1,43 @@
+
+body{
+    background-color: antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    padding: 10px;
+}
+#first{
+    float: left;
+    margin: 0px 30px 0 px 30px;
+    width: 400px;
+    height: 500px;
+    padding: 20px;
+}
+#patema{
+    float: right;
+    margin: 0px 30px 0 px 30px;
+    width: 700px;
+    height: 500px;
+    padding: 20px;
+}
+.patema_about{
+    margin-top: 250px;
+}
+.ej_about{
+    margin-top: 200px;
+}
+#ej{
+    float: left;
+    padding: 20px;
+}
+.nav{
+    display: flex;
+    background-color: burlywood;
+    justify-content: center;
+    padding: 25px;
+}
+.nav a{
+    padding: 10px;
+}
+.trailer{
+    margin-top: 250px;
+}

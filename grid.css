@@ -1,0 +1,109 @@
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "welcome welcome welcome"
+    "header header header"
+    "menu main right"
+    "img img img"
+    "footer footer footer";
+    gap: 10px;
+}
+.header{
+    grid-area: header;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+
+}
+.menu{
+    grid-area: menu;
+}
+.main{
+    grid-area: main;
+
+}
+.right{
+    grid-area: right;
+
+}
+.footer{
+    grid-area: footer;
+    font-family: 'Times New Roman', Times, serif;
+}
+.grid div{
+    padding: 10px;
+    background-color: blanchedalmond;
+}
+@media screen and (max-width: 400px){
+    .grid{
+    display: grid;
+    grid-template-areas: 
+    "welcome welcome welcome"
+    "header header header"
+    "menu main"
+    "right right right"
+    "footer footer footer";
+    gap: 10px;
+}
+    img{
+        width: 250px;
+    }
+    body{
+        font-size: 10px;
+    }
+    .menu{
+        display: grid;
+    grid-area: menu;
+    grid-template-columns: minmax(190px, 1fr);
+}
+.main{
+    display: grid;
+    grid-area: main;
+    grid-template-columns: minmax(190px, 1fr);
+}
+.right{
+    display: grid;
+    grid-area: right;
+    grid-template-columns: minmax(300px, 1fr);
+}
+}
+@media screen and (min-width: 1440px){
+    img{
+        width: 1300px;
+    }
+    body{
+        font-size: 15px;
+    }
+    .menu{
+        display: grid;
+    grid-area: menu;
+    grid-template-columns: minmax(480px, 1fr);
+}
+.main{
+    display: grid;
+    grid-area: main;
+    grid-template-columns: minmax(480px, 1fr);
+}
+.right{
+    display: grid;
+    grid-area: right;
+    grid-template-columns: minmax(480px, 1fr);
+}
+}
+.img{
+    grid-area: img;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-items: center;
+}
+img div{
+    align-items: center;
+}
+h2{
+    color:black;
+}
+.welc{
+    grid-area: welcome;
+}
+body{
+    background-color: aliceblue;
+}
